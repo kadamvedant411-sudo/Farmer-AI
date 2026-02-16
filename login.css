@@ -1,0 +1,82 @@
+/* ---------- Global Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---------- Page Layout ---------- */
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f7f3;            /* soft greenish background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* ---------- Main Wrapper ---------- */
+.wrapper {
+  background: #fff;
+  width: 340px;
+  padding: 2rem 2.5rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.wrapper h1 {
+  font-size: 1.8rem;
+  color: #2d572c;                 /* deep green heading */
+  margin-bottom: 1.5rem;
+}
+
+/* ---------- Form Elements ---------- */
+form label {
+  display: block;
+  margin-top: 1rem;
+  text-align: left;
+  font-weight: 500;
+  color: #333;
+}
+
+form input {
+  width: 100%;
+  margin-top: 0.4rem;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+form input:focus {
+  border-color: #4caf50;          /* highlight on focus */
+}
+
+/* ---------- Button ---------- */
+form button {
+  width: 100%;
+  margin-top: 1.5rem;
+  padding: 0.7rem;
+  background: #4caf50;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+form button:hover {
+  background: #45a049;
+}
+
+/* ---------- Status Message ---------- */
+.status-msg {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: #2d572c;
+}

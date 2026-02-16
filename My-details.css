@@ -1,0 +1,115 @@
+/* Background */
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg,#dcefdc,#b6e3b6);
+  padding: 40px;
+}
+
+/* Page */
+
+.page {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1f4d1f;
+  font-size: 2.2rem;
+}
+
+/* Grid layout */
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+/* Cards */
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  color: #2d572c;
+}
+
+/* Details display */
+
+.details p {
+  margin: 8px 0;
+  padding: 6px;
+  background: #f5fbf5;
+  border-radius: 6px;
+}
+
+/* Form */
+
+form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 600;
+  color: #333;
+}
+
+form input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border 0.2s;
+}
+
+form input:focus {
+  border-color: #4caf50;
+  outline: none;
+}
+
+/* Button */
+
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: linear-gradient(135deg,#4caf50,#2e7d32);
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Status */
+
+.status-msg {
+  margin-top: 15px;
+  color: #1b5e20;
+  font-weight: bold;
+}
+
+/* Responsive */
+
+@media(max-width:768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

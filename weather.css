@@ -1,0 +1,116 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BACKGROUND */
+body {
+  font-family: "Segoe UI", sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* sky + farm gradient */
+  background: linear-gradient(
+    180deg,
+    #87ceeb 0%,
+    #a8e063 60%,
+    #56ab2f 100%
+  );
+}
+
+/* WRAPPER */
+.weather-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* GLASS CARD */
+.weather-card {
+  width: 380px;
+  padding: 2rem;
+
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(10px);
+
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+
+  text-align: center;
+
+  animation: fadeIn 0.6s ease;
+}
+
+.weather-card h1 {
+  color: #2f4f2f;
+  margin-bottom: 0.3rem;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+/* SEARCH */
+.search-box {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 0.7rem;
+
+  border-radius: 8px;
+  border: 1px solid #ccc;
+
+  outline: none;
+  transition: 0.3s;
+}
+
+.search-box input:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 5px rgba(76,175,80,0.5);
+}
+
+.search-box button {
+  padding: 0.7rem 1rem;
+
+  background: linear-gradient(135deg, #56ab2f, #4caf50);
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.search-box button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* RESULT CARD */
+.result {
+  background: #f4fff4;
+  padding: 1rem;
+
+  border-radius: 10px;
+  color: #333;
+  font-size: 1rem;
+
+  min-height: 70px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

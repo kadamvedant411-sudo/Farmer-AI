@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Farmer Friend AI Dashboard</title>
+
+<link rel="stylesheet" href="Homepg.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header class="navbar">
+<nav>
+<ul class="nav-links">
+
+<li id="loginLink"><a href="login.html" class="btn">Login</a></li>
+<li id="signupLink"><a href="signup.html" class="btn">Sign Up</a></li>
+
+<li id="logoutLink" style="display:none;">
+<a href="#" id="logoutBtn" class="btn">Logout</a>
+</li>
+
+<li><a href="Homepg.html" id="navHome">Home</a></li>
+<li><a href="My-details.html" id="navDetails">My Details</a></li>
+<li><a href="camera.html" id="navCamera">Capture Soil</a></li>
+<li><a href="weather.html" id="navWeather">Daily Weather</a></li>
+
+<li class="dropdown">
+<a href="#">Language ▾</a>
+<ul class="dropdown-menu">
+<li><a href="#" onclick="setLanguage('en')">English</a></li>
+<li><a href="#" onclick="setLanguage('hi')">हिन्दी</a></li>
+<li><a href="#" onclick="setLanguage('mr')">मराठी</a></li>
+</ul>
+</li>
+
+</ul>
+</nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+<div class="overlay">
+<div class="center-text">
+<h1 id="heroTitle">Welcome Farmer</h1>
+<p id="heroSubtitle">
+Smart crop & fertilizer insights powered by AI
+</p>
+</div>
+</div>
+</section>
+
+<!-- DASHBOARD -->
+
+<section class="dashboard">
+
+<div class="card">
+<h3>🌱 Soil Health</h3>
+<p>Nitrogen: 45</p>
+<p>Phosphorus: 32</p>
+<p>pH Level: 6.2</p>
+
+<canvas id="soilChart"></canvas>
+</div>
+
+<div class="card">
+  <h3>🌦 Weather Snapshot</h3>
+
+  <p id="weatherTemp">Loading...</p>
+  <p id="weatherHumidity"></p>
+  <p id="weatherRain"></p>
+
+</div>
+
+
+<div class="card">
+  <h3>🧪 Fertilizer Recommendation</h3>
+
+  <p class="highlight" id="fertilizerOutput">
+    Analyzing soil...
+  </p>
+
+</div>
+
+
+<div class="card">
+<h3>🌾 Crop Advisory</h3>
+<p>✔ Fertilize after rainfall</p>
+<p>✔ Monitor soil moisture</p>
+<p>✔ Maintain soil balance</p>
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<div class="footer-content">
+
+<div class="footer-section">
+<h3>AI Farm Assist</h3>
+<p>Smart AI agriculture platform for farmers.</p>
+</div>
+
+<div class="footer-section">
+<h3>Quick Links</h3>
+<ul>
+<li><a href="My-details.html">My Details</a></li>
+<li><a href="camera.html">Soil Analysis</a></li>
+<li><a href="weather.html">Weather</a></li>
+</ul>
+</div>
+
+<div class="footer-section">
+<h3>Contact</h3>
+<p>Email: support@aifarm.com</p>
+<p>Phone: +91 98765 43210</p>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+© 2025 Farmer Friend AI
+</div>
+
+</footer>
+
+<script src="translations.js"></script>
+<script src="homepg.js"></script>
+<script src="weather.js"></script>
+</body>
+</html>

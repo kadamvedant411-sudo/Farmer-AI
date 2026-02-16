@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farmer Login | Smart Agri Advisor</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-card">
+      <h1>Farmer Login</h1>
+      <form id="loginForm">
+        <input type="text" id="email" name="username" placeholder="Email" required>
+        <input type="password" id="password" name="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+        <p class="note">New user? Sign up first or log in to continue.</p>
+      </form>
+    </div>
+  </div>
+  <script src="translations.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const lang = localStorage.getItem("lang") || "en";
+  const t = translations[lang];
+
+  // Navbar links
+  document.querySelector('a[href="Homepg.html"]').textContent      = t.nav.home;
+  document.querySelector('a[href="My-details.html"]').textContent  = t.nav.details;
+  document.querySelector('a[href="crops.html"]').textContent       = t.nav.crops;
+  document.querySelector('a[href="fertilizers.html"]').textContent = t.nav.fertilizers;
+  document.querySelector('a[href="weather.html"]').textContent     = t.nav.weather;
+
+  document.getElementById("loginLink").textContent  = t.nav.login;
+  document.getElementById("signupLink").textContent = t.nav.signup;
+  document.getElementById("logoutLink").textContent = t.nav.logout;
+
+  // Hero section
+  const heroTitle = document.querySelector(".hero h1");
+  const heroSub   = document.querySelector(".hero p");
+  if (heroTitle) heroTitle.textContent = t.hero.title;
+  if (heroSub)   heroSub.textContent   = t.hero.subtitle;
+
+  // TODO: Add other page-specific text replacements here
+});
+</script>
+
+<script src="translations.js"></script>
+<script src="language.js"></script>
+<script src="navbar.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>

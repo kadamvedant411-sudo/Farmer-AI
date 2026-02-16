@@ -1,0 +1,84 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  background: #2c3e50;
+  padding: 1rem 2rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #a8e063;
+}
+
+/* Main section */
+.camera-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6rem 1rem 2rem 1rem;
+  background: #f5f5f5;
+  min-height: 100vh;
+  text-align: center;
+}
+
+.camera-main h1 {
+  margin-bottom: 2rem;
+  color: #2c3e50;
+}
+
+.camera-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+video {
+  border: 3px solid #2c3e50;
+  border-radius: 8px;
+  width: 400px;
+  max-width: 90%;
+  height: auto;
+}
+
+#snap {
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  background-color: #a8e063;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#snap:hover {
+  background-color: #7fbf3f;
+}
+
+#photo {
+  margin-top: 1rem;
+  max-width: 400px;
+  width: 90%;
+  border: 2px solid #2c3e50;
+  border-radius: 8px;
+}
